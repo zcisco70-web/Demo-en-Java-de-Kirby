@@ -1,0 +1,5 @@
+package MiJuego;
+
+public enum Input {
+	DRETA, ESQUERRA, SALT, TRAGAR, ESCUPIR, QUIET, DEJARTRAGAR, AGACHADO, QUITARPODER
+}
